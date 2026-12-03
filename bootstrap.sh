@@ -60,4 +60,9 @@ ln -s $DOTFILES_DIR/starship.toml  $HOME_DIR/.config/starship.toml
 mkdir -p $HOME_DIR/.config/ghostty
 ln -s $DOTFILES_DIR/ghostty_config $HOME_DIR/.config/ghostty/config
 
+# Pi coding agent
+mkdir -p $HOME_DIR/.pi/agent
+ln -s $DOTFILES_DIR/pi/agent/AGENTS.md $HOME_DIR/.pi/agent/AGENTS.md
+ln -s $DOTFILES_DIR/pi/agent/skills $HOME_DIR/.pi/agent/skills
+
 echo -e "Set up of dotfiles complete."
